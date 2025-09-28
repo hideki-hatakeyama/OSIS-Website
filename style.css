@@ -1,0 +1,422 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.main{
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgb(255, 255, 255)33%,rgb(0, 0, 0)33%, rgb(160, 156, 156));
+  background-position: center;
+  background-size: cover;
+  height: 109vh;
+}
+
+.navbar{
+  width: 1200px;
+  height: 75px;
+  margin: auto;
+
+}
+
+.icon{
+  width: 200px;
+  float: left;
+  height: 70px;
+}
+
+.logo{
+  color: #ffffff;
+  font-size: 40px;
+  font-family: Arial;
+  padding-left: 30px;
+  float: left;
+  padding-top: 20px;
+}
+
+.menu{
+  width: 800px;
+  float: right;
+  height: 70px;
+  font-size: 30px;
+
+}
+
+ul{
+  float: left;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ul li{
+  list-style: none;
+  margin-left: 60px;
+  margin-top: 27px;
+  font-size: 18px;
+
+}
+
+ul li a{
+  text-decoration: none;
+  color: #ff7200;
+  font-family: Arial;
+  font-weight: bold;
+  transition: 0.4s ease-in-out;
+}
+
+ul li a:hover{
+  color: #ffffff;
+}
+
+.search{
+  width: 330px;
+  float: left;
+  margin-left: 270px;
+
+}
+.srch{
+  font-family: 'Times New Roman';
+  width: 200px;
+  height: 40px;
+  background: transparent;
+  border: 1px solid #ff7200;
+  margin-top: 13px;
+  color: #ffff;
+  border-right: none;
+  font-size: 16px;
+  float: left;
+  padding: 10px;
+  border-bottom-left-radius: 5px;
+  border-top-left-radius: 5px;
+}
+
+.btn{
+  width: 100px;
+  height: 40px;
+  background: #ff7200;
+  border: 2px solid #ff7200;
+  margin-top: 13px;
+  color: #ffff;
+  font-size: 15px;
+  border-bottom-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+
+}
+
+.btn:focus{
+  outline: none;
+
+}
+
+.srch:focus{
+  outline: none;
+}
+
+.content{
+  width: 400px;
+  height: auto;
+  margin: auto;
+  color: #ffff;
+  position: relative;
+
+}
+
+.content .part{
+  padding-left: 30px;
+  padding-bottom: 30px;
+  font-family: Arial;
+  letter-spacing: 1.2px;
+  line-height: 30px;
+  float: left;
+  font-size: 30px;
+
+}
+
+.content h1{
+  font-family: 'Times New Roman';
+  font-size:  50px;
+  padding-left: 20px;
+  margin-top: 9%;
+  letter-spacing: 2px;
+}
+
+.content .cn{
+  width: 160px;
+  height: 40px;
+  background:#ff7200;
+  border: none;
+  margin-bottom: 10px;
+  margin-left: 20px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+
+}
+
+.content .cn a{
+  text-decoration: none;
+  color: #000000;
+  transition: .3s ease;
+
+}
+
+.cn:hover{
+  background-color: #000000;
+}
+
+.content span{
+  color: #ff7200;
+  font-size: 65px;
+}
+
+.form{
+  width: 240px;
+  height: 320px;
+  background: linear-gradient(to top, rgb(120, 120, 146)50%, rgb(171, 171, 193)50%);
+  position: absolute;
+  top: 400px;
+  left: 1600px;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.form h2{
+  width: 220px;
+  font-family: sans-serif;
+  text-align: center;
+  color: #ff7200;
+  font-size: 22px;
+  background-color: #ffff;
+  border-radius: 10px;
+  margin: 2px;
+  padding: 8px;
+
+}
+
+.form input{
+  width: 240px;
+  height: 35px;
+  background: transparent;
+  border-bottom: 1px solid #ff7200;
+  border-top: none;
+  border-right: none;
+  border-left: none;
+  color: #ffff;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-top: 30px;
+  font-family: sans-serif;
+
+}
+
+.form input:focus{
+  outline: none;
+}
+
+::placeholder{
+  color: #ffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.but1{
+  width: 100px;
+  height: 40px;
+  background: transparent #ffff;
+  border: 2px solid #ff7200;
+  margin-top: 20px;
+  color: #ff7200;
+  border-bottom-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  padding-left: 20px;
+  position: relative;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.but2{
+  width: 100px;
+  height: 40px;
+  background: transparent #ffff;
+  border: 2px solid #ff7200;
+  margin-top: 20px;
+  color: #ff7200;
+  border-bottom-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  padding-left: 20px;
+  position: relative;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.but3{
+    width: 100px;
+    height: 40px;
+    background: transparent #ffff;
+    border: 2px solid #ff7200;
+    margin-top: 20px;
+    color: #ff7200;
+    border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    padding-left: 20px;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.but4{
+    width: 100px;
+    height: 40px;
+    background: transparent #ffff;
+    border: 2px solid #ff7200;
+    margin-top: 20px;
+    color: #ff7200;
+    border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    padding-left: 20px;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.but5{
+    width: 100px;
+    height: 40px;
+    background: transparent #ffff;
+    border: 2px solid #ff7200;
+    margin-top: 20px;
+    color: #ff7200;
+    border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    padding-left: 20px;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu .but1 a{
+    text-decoration: none;
+    color: #000000;
+    transition: .3 ease;
+}
+
+.menu .but1{
+    width: 100px;
+    height: 50px;
+    background: linear-gradient(to top, rgb(120, 120, 120),50% rgb(255, 255, 255)50%);
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.menu .but2 a{
+    text-decoration: none;
+    color: #000000;
+    transition: .3 ease;
+}
+
+.menu .but2{
+    width: 100px;
+    height: 50px;
+    background: linear-gradient(to top, rgb(120, 120, 120)50%, rgb(255, 255, 255)50%);
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.menu .but3 a{
+    text-decoration: none;
+    color: #000000;
+    transition: .3 ease;
+}
+
+.menu .but3{
+    width: 100px;
+    height: 50px;
+    background: linear-gradient(to top, rgb(120, 120, 120)50%, rgb(255, 255, 255)50%);
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.menu .but4 a{
+    text-decoration: none;
+    color: #000000;
+    transition: .3 ease;
+}
+
+.menu .but4{
+    width: 100px;
+    height: 50px;
+    background: linear-gradient(to top, rgb(120, 120, 120)50%, rgb(255, 255, 255)50%);
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.menu .but5 a{
+    text-decoration: none;
+    color: #000000;
+    transform: .3 ease;
+
+}
+
+.menu .but5{
+    width: 100px;
+    height: 50px;
+    background: linear-gradient(to top, rgb(120, 120, 120)50%, rgb(255, 255, 255)50%);
+    border: none;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.menu .but1 a:hover{
+  color: #ff7200;
+}
+
+.menu .but2 a:hover{
+  color: #ff7200;
+}
+
+.menu .but3 a:hover{
+  color: #ff7200;
+}
+
+.menu .but4 a:hover{
+  color: #ff7200;
+}
+
+.menu .but5 a:hover{
+  color: #ffffff;
+}
+
+.img{
+  float: left;
+  width: 300px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
